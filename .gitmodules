@@ -6,16 +6,6 @@
 [submodule "gentropy"]
 	path = gentropy
 	url = https://github.com/opentargets/gentropy.git
-[submodule "mira"]
-	path = mira
-	url = https://github.com/opentargets/mira.git
-[submodule "OnToma"]
-	path = OnToma
-	url = https://github.com/opentargets/OnToma.git
-
-
-# Pipeline
-
 [submodule "pipeline"]
 	path = pipeline
 	url = https://github.com/opentargets/pipeline.git
@@ -29,12 +19,12 @@
 [submodule "platform-webapp"]
 	path = platform-webapp
 	url = https://github.com/opentargets/platform-webapp.git
-[submodule "platform-api"]
-	path = platform-api
-	url = https://github.com/opentargets/platform-api.git
 [submodule "platform-ai-api"]
 	path = platform-ai-api
 	url = https://github.com/opentargets/platform-ai-api.git
 [submodule "platform-deployment-nextgen"]
 	path = platform-deployment-nextgen
 	url = https://github.com/opentargets/platform-deployment-nextgen.git
+[submodule "platform-api-nextgen"]
+	path = platform-api-nextgen
+	url = https://github.com/opentargets/platform-api-nextgen.git
